@@ -32,7 +32,7 @@ Then register it in `collect()` and add a test.
 ## Local workflow
 
 ```bash
-git clone https://github.com/OWNER/env-doctor.git
+git clone https://github.com/sd5622/env-doctor.git
 cd env-doctor
 npm test
 node bin/env-doctor.mjs

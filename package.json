@@ -39,10 +39,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OWNER/env-doctor.git"
+    "url": "git+https://github.com/sd5622/env-doctor.git"
   },
   "bugs": {
-    "url": "https://github.com/OWNER/env-doctor/issues"
+    "url": "https://github.com/sd5622/env-doctor/issues"
   },
-  "homepage": "https://github.com/OWNER/env-doctor#readme"
+  "homepage": "https://github.com/sd5622/env-doctor#readme"
 }

@@ -2,7 +2,7 @@
 
 > Find out why your Node.js environment misbehaves — in one command, with copy-paste fixes.
 
-[![CI](https://github.com/OWNER/env-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/env-doctor/actions/workflows/ci.yml)
+[![CI](https://github.com/sd5622/env-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/sd5622/env-doctor/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/env-doctor.svg)](https://www.npmjs.com/package/env-doctor)
 [![license](https://img.shields.io/npm/l/env-doctor.svg)](./LICENSE)
 
