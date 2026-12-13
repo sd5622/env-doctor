@@ -1,0 +1,48 @@
+{
+  "name": "env-doctor",
+  "version": "0.1.0",
+  "description": "Diagnose broken Node.js dev environments: registry, proxies, PATH drift, sandbox backends and disk pressure — with copy-paste fixes.",
+  "type": "module",
+  "bin": {
+    "env-doctor": "bin/env-doctor.mjs"
+  },
+  "exports": {
+    ".": "./lib/collect.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/env-doctor.mjs",
+    "test": "node --test",
+    "lint": "node --check bin/env-doctor.mjs && node --check lib/collect.mjs && node --check lib/render.mjs",
+    "test:watch": "node --test --watch"
+  },
+  "keywords": [
+    "cli",
+    "diagnostics",
+    "nodejs",
+    "npm",
+    "termux",
+    "proot",
+    "sandbox",
+    "devtools"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/env-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OWNER/env-doctor/issues"
+  },
+  "homepage": "https://github.com/OWNER/env-doctor#readme"
+}

@@ -1,0 +1,29 @@
+name: Bug report
+description: A check reports the wrong thing, or the CLI crashes
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please include the JSON output — it is the fastest way to see what the check observed.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did env-doctor report, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Output of `env-doctor --json`
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and Node version
+      placeholder: e.g. Ubuntu 24.04, Node v20.11.0
+    validations:
+      required: true
