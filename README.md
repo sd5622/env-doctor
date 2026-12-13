@@ -3,8 +3,8 @@
 > Find out why your Node.js environment misbehaves — in one command, with copy-paste fixes.
 
 [![CI](https://github.com/sd5622/env-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/sd5622/env-doctor/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/env-doctor.svg)](https://www.npmjs.com/package/env-doctor)
-[![license](https://img.shields.io/npm/l/env-doctor.svg)](./LICENSE)
+[![npm](https://img.shields.io/npm/v/@jsuddyd/env-doctor.svg)](https://www.npmjs.com/package/@jsuddyd/env-doctor)
+[![license](https://img.shields.io/npm/l/@jsuddyd/env-doctor.svg)](./LICENSE)
 
 `env-doctor` is a zero-dependency diagnostic for the environment problems that waste
 the most time and produce the least useful error messages:
@@ -20,13 +20,13 @@ It only reads. Nothing is installed, written, or reconfigured.
 ## Install
 
 ```bash
-npm i -g env-doctor
+npm i -g @jsuddyd/env-doctor
 ```
 
 Or run without installing:
 
 ```bash
-npx env-doctor
+npx @jsuddyd/env-doctor
 ```
 
 ## Usage
@@ -74,7 +74,7 @@ linux/arm64 · kernel 6.12.81 · node v24.22.1
 
 ```yaml
 - name: Environment sanity
-  run: npx env-doctor --strict
+  run: npx @jsuddyd/env-doctor --strict
 ```
 
 ## Why it exists

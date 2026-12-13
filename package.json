@@ -1,5 +1,5 @@
 {
-  "name": "env-doctor",
+  "name": "@jsuddyd/env-doctor",
   "version": "0.1.0",
   "description": "Diagnose broken Node.js dev environments: registry, proxies, PATH drift, sandbox backends and disk pressure — with copy-paste fixes.",
   "type": "module",
